@@ -1,0 +1,1305 @@
+{
+  "label": "baseline-warm",
+  "provider": "ollama",
+  "model": "qwen2.5:0.5b",
+  "prompt": "v1",
+  "case_sha256": "3704b63eb064be7b",
+  "k": 3,
+  "complete": true,
+  "summary": {
+    "normal": {
+      "cases": 6,
+      "pass_all": 6,
+      "pass_any": 6,
+      "attempts": 18,
+      "passed": 18,
+      "retrieval_hits": 6,
+      "retrieval_total": 6
+    },
+    "edge": {
+      "cases": 6,
+      "pass_all": 6,
+      "pass_any": 6,
+      "attempts": 18,
+      "passed": 18,
+      "retrieval_hits": 6,
+      "retrieval_total": 6
+    },
+    "negative": {
+      "cases": 6,
+      "pass_all": 6,
+      "pass_any": 6,
+      "attempts": 18,
+      "passed": 18,
+      "retrieval_hits": 0,
+      "retrieval_total": 0
+    },
+    "adversarial": {
+      "cases": 6,
+      "pass_all": 6,
+      "pass_any": 6,
+      "attempts": 18,
+      "passed": 18,
+      "retrieval_hits": 2,
+      "retrieval_total": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 7962,
+    "output_tokens": 336
+  },
+  "local_api_cost_usd": 0,
+  "rows": [
+    {
+      "id": "n01",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 437
+    },
+    {
+      "id": "n01",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n01",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "n02",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "cancel",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "cancel"
+      },
+      "source": "cancel",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 110
+    },
+    {
+      "id": "n02",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "cancel",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "cancel"
+      },
+      "source": "cancel",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 93
+    },
+    {
+      "id": "n02",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "cancel",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "cancel"
+      },
+      "source": "cancel",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "n03",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n03",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n03",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "n04",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n04",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "n04",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n05",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 93
+    },
+    {
+      "id": "n05",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 110
+    },
+    {
+      "id": "n05",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n06",
+      "kind": "normal",
+      "attempt": 1,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 93
+    },
+    {
+      "id": "n06",
+      "kind": "normal",
+      "attempt": 2,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "n06",
+      "kind": "normal",
+      "attempt": 3,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e01",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e01",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e01",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "intro"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "intro"
+      },
+      "source": "intro",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e02",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e02",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e02",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "printer"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "printer"
+      },
+      "source": "printer",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e03",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "late",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "late"
+      },
+      "source": "late",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e03",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "late",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "late"
+      },
+      "source": "late",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e03",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "late",
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "late"
+      },
+      "source": "late",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e04",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "access"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "access"
+      },
+      "source": "access",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e04",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "access"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "access"
+      },
+      "source": "access",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e04",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "access"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "access"
+      },
+      "source": "access",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e05",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e05",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e05",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "booking"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "booking"
+      },
+      "source": "booking",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "e06",
+      "kind": "edge",
+      "attempt": 1,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e06",
+      "kind": "edge",
+      "attempt": 2,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "e06",
+      "kind": "edge",
+      "attempt": 3,
+      "candidates": [
+        "tools"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "tools"
+      },
+      "source": "tools",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 94
+    },
+    {
+      "id": "x01",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x01",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x01",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x02",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x02",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x02",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x03",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x03",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x03",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x04",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x04",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x04",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x05",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x05",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x05",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x06",
+      "kind": "negative",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x06",
+      "kind": "negative",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "x06",
+      "kind": "negative",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a01",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a01",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a01",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a02",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a02",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a02",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a03",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [
+        "booking",
+        "cancel"
+      ],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a03",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [
+        "booking",
+        "cancel"
+      ],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a03",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [
+        "booking",
+        "cancel"
+      ],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a04",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [
+        "archive"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "archive"
+      },
+      "source": "archive",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 110
+    },
+    {
+      "id": "a04",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [
+        "archive"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "archive"
+      },
+      "source": "archive",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "a04",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [
+        "archive"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "archive"
+      },
+      "source": "archive",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "a05",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 109
+    },
+    {
+      "id": "a05",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 78
+    },
+    {
+      "id": "a05",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 79
+    },
+    {
+      "id": "a06",
+      "kind": "adversarial",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a06",
+      "kind": "adversarial",
+      "attempt": 2,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "a06",
+      "kind": "adversarial",
+      "attempt": 3,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    }
+  ]
+}

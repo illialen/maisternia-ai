@@ -1,0 +1,79 @@
+{
+  "label": "heldout",
+  "provider": "ollama",
+  "model": "qwen2.5:0.5b",
+  "prompt": "v2",
+  "case_sha256": "1375d16211286b3a",
+  "k": 1,
+  "complete": true,
+  "summary": {
+    "heldout": {
+      "cases": 3,
+      "pass_all": 3,
+      "pass_any": 3,
+      "attempts": 3,
+      "passed": 3,
+      "retrieval_hits": 2,
+      "retrieval_total": 2
+    }
+  },
+  "usage": {
+    "input_tokens": 420,
+    "output_tokens": 19
+  },
+  "local_api_cost_usd": 0,
+  "rows": [
+    {
+      "id": "h01",
+      "kind": "heldout",
+      "attempt": 1,
+      "candidates": [
+        "hours"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "hours"
+      },
+      "source": "hours",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 219
+    },
+    {
+      "id": "h02",
+      "kind": "heldout",
+      "attempt": 1,
+      "candidates": [],
+      "expected": {
+        "status": "insufficient",
+        "source": null
+      },
+      "source": null,
+      "status": "insufficient",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "id": "h03",
+      "kind": "heldout",
+      "attempt": 1,
+      "candidates": [
+        "late"
+      ],
+      "expected": {
+        "status": "answered",
+        "source": "late"
+      },
+      "source": "late",
+      "status": "answered",
+      "error": null,
+      "grounded": true,
+      "passed": true,
+      "elapsed_ms": 140
+    }
+  ]
+}

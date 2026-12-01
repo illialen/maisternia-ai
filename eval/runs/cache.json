@@ -1,0 +1,12 @@
+{
+  "disabled": {
+    "calls": 8,
+    "hits": 0,
+    "p50_ms": 94.0
+  },
+  "enabled": {
+    "calls": 2,
+    "hits": 6,
+    "p50_ms": 0.0
+  }
+}

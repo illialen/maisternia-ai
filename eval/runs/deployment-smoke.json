@@ -1,0 +1,163 @@
+{
+  "health": {
+    "status": "ready",
+    "version": "1.0.0",
+    "commit": "36ab3b0",
+    "provider": "ollama",
+    "model": "qwen2.5:0.5b",
+    "mode": "local",
+    "storage": true,
+    "retrieval": "6e1312c929d3de35",
+    "circuit": "closed",
+    "ai_enabled": true,
+    "prompt_version": "v2"
+  },
+  "checked": [
+    {
+      "expected": "booking",
+      "source": "booking",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "cancel",
+      "source": "cancel",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "intro",
+      "source": "intro",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "printer",
+      "source": "printer",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "tools",
+      "source": "tools",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "hours",
+      "source": "hours",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "intro",
+      "source": "intro",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "printer",
+      "source": "printer",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "late",
+      "source": "late",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "access",
+      "source": "access",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "booking",
+      "source": "booking",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "tools",
+      "source": "tools",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    },
+    {
+      "expected": "archive",
+      "source": "archive",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": "hours",
+      "source": "hours",
+      "mode": "model",
+      "cached": false
+    },
+    {
+      "expected": null,
+      "source": null,
+      "mode": "retrieval",
+      "cached": false
+    }
+  ],
+  "access": 401,
+  "bad_input": 422
+}
