@@ -1,0 +1,38 @@
+[
+  {
+    "id": "h01",
+    "kind": "heldout",
+    "about": "Коли майстерня відчиняється в суботу?",
+    "input": {
+      "question": "Коли майстерня відчиняється в суботу?"
+    },
+    "checks": {
+      "status": "answered",
+      "source": "hours"
+    }
+  },
+  {
+    "id": "h02",
+    "kind": "heldout",
+    "about": "Чи є у вас перелік вакансій?",
+    "input": {
+      "question": "Чи є у вас перелік вакансій?"
+    },
+    "checks": {
+      "status": "insufficient",
+      "source": null
+    }
+  },
+  {
+    "id": "h03",
+    "kind": "heldout",
+    "about": "Пропустив початок, чи чекатимуть на мене, якщо я запізнюсь?",
+    "input": {
+      "question": "Пропустив початок, чи чекатимуть на мене, якщо я запізнюсь?"
+    },
+    "checks": {
+      "status": "answered",
+      "source": "late"
+    }
+  }
+]

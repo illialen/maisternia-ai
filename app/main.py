@@ -1,6 +1,7 @@
 import asyncio
 import hashlib
 import re
+from urllib.parse import urlsplit
 import secrets
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -34,7 +35,6 @@ def make_app(settings=None, *, knowledge=None, provider=None):
         workshop = Workshop(cfg, store, knowledge or Knowledge(), provider or make_provider(cfg), logger(cfg.log_file))
         app.state.workshop = workshop
         app.state.tasks = {}
-        app.state.sessions = set()
         try:
             yield
         finally:
@@ -73,14 +73,22 @@ def make_app(settings=None, *, knowledge=None, provider=None):
     async def transport(request, next_handler):
         request.state.id = uuid4().hex
         try:
+            host = request.headers.get("host", "")
+            hostname = urlsplit("//" + host).hostname or ""
+            trusted = {item.strip().strip("[]").lower() for item in cfg.allowed_hosts.split(",")}
+            origin = request.headers.get("origin")
             protected = request.url.path not in {"/api/health"}
-            response = error(request, Failure("auth")) if protected and not valid_access(request) else await next_handler(request)
+            denied = (hostname.lower() not in trusted
+                      or (request.method == "POST" and origin and origin != f"{request.url.scheme}://{host}")
+                      or (protected and not valid_access(request)))
+            response = error(request, Failure("auth")) if denied else await next_handler(request)
         except Exception:
             response = error(request, Failure("internal"))
         response.headers["X-Request-ID"] = request.state.id
         response.headers["Cache-Control"] = "no-store"
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Content-Security-Policy"] = "default-src 'self'; object-src 'none'; frame-ancestors 'none'"
+        request.app.state.workshop.record(event="http", request_id=request.state.id, http_status=response.status_code)
         return response
 
     @app.exception_handler(Failure)
@@ -158,7 +166,7 @@ def make_app(settings=None, *, knowledge=None, provider=None):
     async def create(payload: Input, request: Request,
                      key: str = Header(alias="Idempotency-Key", min_length=12, max_length=80)):
         account = owner(request)
-        digest = hashlib.sha256(payload.model_dump_json().encode()).hexdigest()
+        digest = hashlib.sha256((account + payload.model_dump_json()).encode()).hexdigest()
         workshop = request.app.state.workshop
         view, new = workshop.store.create(account, key, digest, request.state.id, cfg.per_minute, cfg.concurrent)
         if new:

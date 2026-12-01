@@ -1,1 +1,56 @@
-{}
+{
+  "booking": {
+    "raw": "{\n  \"source_id\": \"booking\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 203,
+    "output_tokens": 11
+  },
+  "cancel": {
+    "raw": "{\n  \"source_id\": \"cancel\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 269,
+    "output_tokens": 11
+  },
+  "intro": {
+    "raw": "{\n  \"source_id\": \"intro\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 185,
+    "output_tokens": 11
+  },
+  "printer": {
+    "raw": "{\n  \"source_id\": \"printer\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 209,
+    "output_tokens": 11
+  },
+  "tools": {
+    "raw": "{\"source_id\": \"tools\"}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 206,
+    "output_tokens": 8
+  },
+  "hours": {
+    "raw": "{\n  \"source_id\": \"hours\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 215,
+    "output_tokens": 11
+  },
+  "late": {
+    "raw": "{\"source_id\": \"late\"}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 263,
+    "output_tokens": 8
+  },
+  "access": {
+    "raw": "{\"source_id\": \"access\"}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 202,
+    "output_tokens": 8
+  },
+  "archive": {
+    "raw": "{\n  \"source_id\": \"archive\"\n}",
+    "model": "qwen2.5:0.5b",
+    "input_tokens": 222,
+    "output_tokens": 11
+  }
+}

@@ -1,5 +1,4 @@
 import os
-from dataclasses import dataclass
 from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
@@ -16,6 +15,7 @@ class Settings(BaseModel):
     database: str = "state/workshop.sqlite3"
     log_file: str = "state/workshop.log"
     host: str = "127.0.0.1"
+    allowed_hosts: str = "127.0.0.1,localhost,[::1],testserver"
     port: int = Field(default=8080, ge=1, le=65535)
     version: str = "1.0.0"
     commit: str = "local"
