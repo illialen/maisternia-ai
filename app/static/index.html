@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Майстерня · Довідник</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/main.js"></script></head>
+<body><main><header><span class="mark" aria-hidden="true">М</span><strong>Майстерня</strong><span class="tag">Довідник учасника</span></header>
+<section class="hero"><h1>Знайди правило майстерні</h1><p>Запитай про запис, доступ або обладнання. Відповідь містить витяг і посилання на правило.</p></section>
+<div class="layout"><section class="primary">
+<form id="ask"><label for="question">Твоє запитання</label>
+<textarea id="question" minlength="3" maxlength="320" rows="3" required aria-describedby="field-help field-error" placeholder="Наприклад, як записатися на заняття?"></textarea>
+<div class="field-footer"><span id="field-help">Від 3 до 320 символів</span><span id="field-error" role="alert"></span></div>
+<div class="actions"><button id="submit" type="submit">Знайти правило</button><button type="button" class="secondary" id="cancel" hidden>Скасувати</button><button type="button" class="secondary" id="retry" hidden>Повторити</button></div></form>
+<section id="outcome" class="outcome" aria-live="polite" aria-atomic="true"><h2 id="state-title">Відповідь</h2><p id="status">Результат з’явиться після пошуку.</p><div id="result"></div></section>
+</section><aside><section><h2>Що можна запитати</h2><div class="examples"><button class="example" data-question="Як записатися на майстер-клас?" type="button">Запис на заняття</button><button class="example" data-question="Які матеріали можна друкувати на 3D-принтері?" type="button">Матеріали 3D-друку</button><button class="example" data-question="Як знайти безбар’єрний вхід?" type="button">Безбар’єрний вхід</button></div></section><section><h2>Історія пошуку</h2><p id="empty">Тут з’являться результати цього браузера.</p><ul id="history"></ul></section></aside>
+</div></main></body></html>

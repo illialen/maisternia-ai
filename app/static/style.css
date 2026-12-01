@@ -1,0 +1,12 @@
+*{box-sizing:border-box} :root{font:16px/1.5 system-ui;color:#172c29;background:#f4f4eb;--ink:#172c29;--muted:#506663;--accent:#185c4d;--line:#c8d6cb}
+body{margin:0} main{max-width:1080px;padding:24px clamp(18px,5vw,58px) 55px;margin:auto} header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:19px}
+.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--accent);color:white;font-weight:800}.tag{margin-left:auto;color:var(--muted);font-size:.875rem}
+.hero{padding:42px 0 29px}.hero h1{font-size:clamp(2rem,4vw,3.55rem);line-height:1.04;letter-spacing:-.05em;margin:0 0 11px}.hero p{margin:0;color:var(--muted);max-width:48rem}
+.layout{display:grid;grid-template-columns: minmax(0,2fr) minmax(235px,1fr);gap:22px;align-items:start}
+form,.outcome,aside section{padding:22px;background:#fff;border:1px solid var(--line);border-radius:13px}.outcome,aside section+section{margin-top:16px}.outcome{min-height:144px}
+label,h2{font-weight:760} h2{margin:0 0 9px;font-size:1.08rem} p{margin:0 0 10px} textarea{display:block;width:100%;margin-top:8px;border-radius:8px;border:1px solid #718a80;resize:vertical;padding:10px;font:inherit;color:var(--ink)} textarea[aria-invalid=true]{border:2px solid #a03728}
+.field-footer{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:.86rem;margin:5px 0 13px} #field-error{color:#8e251d}.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;border:1px solid transparent;border-radius:8px;padding:8px 13px;background:var(--accent);color:white;font-weight:650}button[hidden]{display:none} button:disabled{opacity:.55;cursor:default}
+.secondary,.example{background:#e8f3eb;color:#174e42;border-color:#bdd4c5}.example{text-align:left}.examples{display:grid;gap:8px}
+a{color:#13594a} :focus-visible{outline:3px solid #ba6a13;outline-offset:3px} #status,#empty,.meta{color:var(--muted)} #history{padding:0;list-style:none;margin:0} #history button{width:100%;text-align:left;background:none;color:#154e41;border-bottom:1px solid var(--line);border-radius:0;padding:7px 0;overflow-wrap:anywhere} #result{overflow-wrap:anywhere} .meta{font-size:.84rem;margin-top:8px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.hero{padding-top:27px}}
